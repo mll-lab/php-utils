@@ -67,3 +67,9 @@ parameters:
   - message: '#Fetching class constant class of deprecated class PhpParser\\Node\\Stmt\\PropertyProperty#'
     paths:
     - src/PHPStan/Rules/PropertyNameIdToIDRule.php
+
+  # TODO remove when the minimum PHP version reaches 8.1
+  # PhpSpreadsheet 1.x, the last branch for PHP 7.4 and 8.0, deprecates itself in favor of release 5
+  - message: '#deprecated class PhpOffice\\PhpSpreadsheet\\Spreadsheet#'
+    paths:
+    - src/Qiaxcel/QiaxcelImport.php
