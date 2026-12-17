@@ -1,7 +1,13 @@
 parameters:
+  # Asserts the narrowing of @phpstan-assert-if-true, which PHPStan 1.8 does not know
+  excludePaths:
+    - ../tests/PHPStan/data/array-util-has-only-string-keys.php
   ignoreErrors:
     # @phpstan-ignore inline comment not supported in older PHPStan
     - '#Unknown PHPDoc tag: @phpstan-ignore#'
+
+    # @phpstan-assert-if-true needs PHPStan 1.9, lowest deps on PHP < 8.1 resolve to PHPStan 1.8
+    - '#Unknown PHPDoc tag: @phpstan-assert-if-true#'
 
     # Older PHPStan has stricter/different closure parameter typehint checking
     - '#(Closure|Arrow function) parameter .* is missing a native type hint\.#'
