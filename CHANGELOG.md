@@ -1,5 +1,11 @@
 # Changelog
 
+## [7.5.0](https://github.com/mll-lab/php-utils/compare/v7.4.0...v7.5.0) (2026-12-17)
+
+### Features
+
+* add ArrayUtil::hasOnlyStringKeys ([#110](https://github.com/mll-lab/php-utils/issues/110)) ([d06fccf](https://github.com/mll-lab/php-utils/commit/d06fccf541fadc4245bc5b99e653f9e12c50c619))
+
 ## [7.4.0](https://github.com/mll-lab/php-utils/compare/v7.3.0...v7.4.0) (2026-11-18)
 
 ### Features
