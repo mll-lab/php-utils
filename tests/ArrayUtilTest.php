@@ -14,7 +14,7 @@ final class ArrayUtilTest extends TestCase
      * @param array<mixed> $array
      */
     #[DataProvider('stringKeyedArrays')]
-    public function testHasOnlyStringKeys(bool $expected, array $array): void
+    public function testRecognizesStringKeyedArrays(bool $expected, array $array): void
     {
         self::assertSame($expected, ArrayUtil::hasOnlyStringKeys($array));
     }

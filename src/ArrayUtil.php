@@ -8,8 +8,6 @@ namespace MLL\Utils;
 class ArrayUtil
 {
     /**
-     * Narrows the key type for static analysis without copying the array.
-     *
      * @template TValue
      *
      * @param array<TValue> $array
