@@ -3,7 +3,7 @@ parameters:
     # @phpstan-ignore inline comment not supported in older PHPStan
     - '#Unknown PHPDoc tag: @phpstan-ignore#'
 
-    # @phpstan-assert-if-true needs PHPStan 1.9, PHP < 8.1 resolves to 1.8
+    # @phpstan-assert-if-true needs PHPStan 1.9, lowest deps on PHP < 8.1 resolve to PHPStan 1.8
     - '#Unknown PHPDoc tag: @phpstan-assert-if-true#'
 
     # Older PHPStan has stricter/different closure parameter typehint checking
