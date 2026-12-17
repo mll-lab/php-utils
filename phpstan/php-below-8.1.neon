@@ -1,4 +1,7 @@
 parameters:
+  # Asserts the narrowing of @phpstan-assert-if-true, which PHPStan 1.8 does not know
+  excludePaths:
+    - ../tests/PHPStan/data/array-util-has-only-string-keys.php
   ignoreErrors:
     # @phpstan-ignore inline comment not supported in older PHPStan
     - '#Unknown PHPDoc tag: @phpstan-ignore#'
