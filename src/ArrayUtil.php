@@ -16,7 +16,7 @@ class ArrayUtil
      */
     public static function hasOnlyStringKeys(array $array): bool
     {
-        foreach (array_keys($array) as $key) {
+        foreach ($array as $key => $_) {
             if (! is_string($key)) {
                 return false;
             }
